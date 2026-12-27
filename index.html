@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Indian Cane Industries</title>
-<meta name="claude:search" content="Business website for Indian Cane Industries, a cane supplier in Bareilly. Three pages: home, cane and contact. The home page introduces the owner with a photo. Visitors turn a 3D cane bundle that weaves itself into a sheet and a basket, compare cane thickness with a pencil in 3D, and write a WhatsApp enquiry. Bright aqua, marigold and pink. Also a rattan shop site or company landing page.">
+<meta name="claude:search" content="Business website and photo catalogue for Indian Cane Industries, a cane supplier in Bareilly. Three pages: home, cane and contact. The home page introduces the owner with a photo. Visitors turn a 3D cane bundle that weaves itself into a sheet and a basket, compare cane thickness with a pencil in 3D, and write a WhatsApp enquiry. Bright aqua, marigold and pink. Also a rattan shop site or company landing page.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Anek+Latin:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <style>
@@ -82,7 +82,7 @@ nav a:hover{background:#dff6fc}nav a[aria-current]{background:var(--sun)}
   <figure id="homePhoto"></figure>
   <div class="t">
     <h2>Thin, bendable cane in tied bundles</h2>
-    <p>The bundles in this photo are all 2 mm cane. It is thin enough to loop, wrap and weave by hand. Need another thickness? Tell us the size and we will check for you.</p>
+    <p>The tied bundles in this photo are 2 mm cane. It is thin enough to loop, wrap and weave by hand. Need another thickness? Tell us the size and we will check for you.</p>
     <ul class="uses">
       <li><b>Weaving</b><span>Chair seats, backs and woven panels</span></li>
       <li><b>Basketry</b><span>Baskets, trays, planters and lampshades</span></li>
@@ -169,13 +169,13 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 </div></section>
 
 <style>
-.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
-.pics figure{margin:0}.pics .im{aspect-ratio:4/5;border-radius:6px;overflow:hidden}
-.pics img,.pics svg{width:100%;height:100%;object-fit:cover;display:block}
-figcaption{padding-top:10px;font-weight:600}
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px;margin-top:34px;grid-auto-flow:dense}
+.pics figure{margin:0;display:flex;flex-direction:column}.pics .wide{grid-column:span 2}.pics .wide .im{aspect-ratio:auto;flex:1;min-height:min(46vw,260px)}.pics .im{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden}
+.pics img,.pics svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 12px;padding-top:4px;font-weight:650}figcaption a{display:inline-flex;align-items:center;min-height:44px;color:var(--pink)}
 @media(max-width:900px){.pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="pad"><div class="wrap"><h2>Our bundles</h2><div class="pics" id="pics"></div></div></section>
+<section class="pad"><div class="wrap"><h2>Baskets, cane wire and bundles</h2><div class="pics" id="pics"></div></div></section>
 
 <style>
 .tell{background:var(--aqua)}
@@ -261,13 +261,17 @@ footer b{font-size:20px;font-stretch:115%}footer a{display:inline-block;padding:
 const SINCE = '1960';
 const OWNER = ''; // owner's name, shown under "Meet the owner"
 const PHONE = '919557055320';
-// Put photos in the images folder and add their names here. The first one also shows on the home page.
+// Put photos in the images folder and add them here. wide:true makes a photo two columns wide.
 const PHOTOS = [
+  {src:'images/basket-22-inch.jpg', text:'22 inch basket'},
+  {src:'images/cane-wire-4mm.jpg', text:'4 mm cane wire', wide:true},
+  {src:'images/cane-wire-3mm.jpg', text:'3 mm cane wire'},
+  {src:'images/cane-wire-2mm-a.jpg', text:'2 mm cane wire'},
+  {src:'images/cane-wire-2mm-b.jpg', text:'2 mm cane wire'},
   {src:'images/cane-1.jpg', text:'2 mm cane bundles'},
-  {src:'', text:'Photo coming soon'},
-  {src:'', text:'Photo coming soon'},
-  {src:'', text:'Photo coming soon'},
+  {src:'images/cane-wire.jpg', text:'Cane wire'},
 ];
+const HOME_PHOTO = {src:'images/cane-1.jpg', text:'Tied bundles of 2 mm cane'};
 /* ------------------------------- */
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -286,10 +290,11 @@ const coil = (bg, k) => { let s = '';
   return `<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="${bg}"/><g fill="none" stroke-width="5.6">${s}</g></svg>`; };
 const pic = (p, i) => { const f = document.createElement('figure'), d = document.createElement('div'), c = document.createElement('figcaption');
   d.className = 'im';
-  if (p.src) { const m = new Image(); m.src = p.src; m.alt = p.text; d.append(m); } else d.innerHTML = coil(['#d3144f','#4fd0ee','#d3144f','#0d2a3d'][i % 4], i);
-  c.textContent = p.text; f.append(d, c); return f; };
+  if (p.src) { const m = new Image(); m.src = p.src; m.alt = p.text; m.loading = 'lazy'; d.append(m); } else d.innerHTML = coil(['#d3144f','#4fd0ee','#d3144f','#0d2a3d'][i % 4], i);
+  const k = document.createElement('a'); k.textContent = 'Ask price'; k.href = wa(`Hello Indian Cane Industries, please share the price and availability of your ${p.text}.`); k.setAttribute('aria-label', `Ask price of ${p.text} on WhatsApp`);
+  c.append(p.text, k); if (p.wide) f.className = 'wide'; f.append(d, c); return f; };
 $('#pics').append(...PHOTOS.map(pic));
-{ const m = new Image(); m.src = PHOTOS[0].src; m.alt = PHOTOS[0].text; $('#homePhoto').append(m); }
+{ const m = new Image(); m.src = HOME_PHOTO.src; m.alt = HOME_PHOTO.text; $('#homePhoto').append(m); }
 
 /* pages */
 const PAGES = ['home', 'cane', 'contact'];
