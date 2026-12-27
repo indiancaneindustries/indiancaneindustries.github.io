@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indian Cane Industries</title>
+<meta name="claude:search" content="Business website for Indian Cane Industries, a cane supplier in Bareilly. Three pages: home, cane and contact. Visitors turn a 3D cane bundle that weaves itself into a sheet and a basket, compare cane thickness with a pencil in 3D, and write a WhatsApp enquiry. Bright aqua, marigold and pink. Also a rattan shop site or company landing page.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Anek+Latin:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--aqua:#4fd0ee;--sun:#ffc31f;--pink:#d3144f;--ink:#0d2a3d;--soft:#35566a;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 "Anek Latin","Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:125%;font-weight:750;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(35px,5vw,58px)}h2{font-size:clamp(29px,3.8vw,44px)}h3{font-size:21px;letter-spacing:-.01em}
+p{margin:0;max-width:60ch}a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,48px)}
+.pad{padding-block:clamp(48px,7vw,96px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:6px;background:var(--pink);color:#fff;font:650 17px/1.2 "Anek Latin",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ad0c3e}.btn.alt{background:var(--ink)}.btn.alt:hover{background:#1c4560}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.stage{position:relative;touch-action:pan-y;cursor:grab}.stage:active{cursor:grabbing}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--white)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:750;font-stretch:115%;font-size:19px;line-height:1.1}
+.logo svg{width:42px;height:42px;flex:none}
+nav{display:flex;gap:4px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:6px;text-decoration:none;font-weight:600}
+nav a:hover{background:#dff6fc}nav a[aria-current]{background:var(--sun)}
+@media(max-width:560px){header .wrap{flex-direction:column;align-items:stretch;gap:2px;padding-block:8px}nav a{flex:1;justify-content:center}.logo svg{width:34px;height:34px}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#home"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="6" fill="#d3144f"/><g fill="none" stroke-width="5"><path d="M15 6v32M29 6v32" stroke="#ffc31f"/><path d="M6 15h32M6 29h32" stroke="#fff"/><path d="M15 9v12M29 23v12" stroke="#d3144f" stroke-width="8"/><path d="M15 9v12M29 23v12" stroke="#ffc31f"/></g></svg><span>Indian Cane Industries</span></a>
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#cane">Our cane</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<!-- ============ PAGE 1: HOME ============ -->
+<div id="p-home" class="page">
+<style>
+.hero{background:var(--aqua);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:16px}
+.hero .txt{display:grid;gap:22px;padding-block:40px}
+.hero p{font-size:19px;max-width:38ch}
+.hero .stage{height:min(76vh,680px);min-height:440px}
+.pick{display:flex;gap:4px;background:#fff;padding:4px;border-radius:8px;width:max-content;max-width:100%;margin:0 auto 26px;position:relative}
+.pick button{min-height:44px;padding:0 18px;border:0;border-radius:5px;background:none;color:var(--ink);font:600 16px "Anek Latin",sans-serif;cursor:pointer}
+.pick button:hover{background:#dff6fc}.pick button[aria-pressed=true]{background:var(--ink);color:#fff}
+@media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-block:32px 0}.hero .stage{height:400px;min-height:0}}
+</style>
+<section class="hero"><div class="wrap">
+  <div class="txt">
+    <h1>Bareilly cane, sold by the bundle since <span class="yr">1959</span></h1>
+    <p>Indian Cane Industries supplies cane for weaving, basketry and furniture from Kankar Tola in the old city.</p>
+    <div class="row"><a class="btn wa" href="https://wa.me/919557055320">Ask on WhatsApp</a><a class="btn alt" href="#cane">See our cane</a></div>
+  </div>
+  <div>
+    <div class="stage" id="s-hero" role="img" aria-label="3D model of a cane bundle that weaves into a sheet and then a basket. Drag to turn it."></div>
+    <div class="pick" role="group" aria-label="Choose a shape"><button data-f="bundle" aria-pressed="true">Bundle</button><button data-f="weave" aria-pressed="false">Weave</button><button data-f="basket" aria-pressed="false">Basket</button></div>
+  </div>
+</div></section>
+
+<style>
+.show{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.show figure{margin:0}.show img{width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:6px}
+.show .t{display:grid;gap:20px}
+.uses{list-style:none;margin:10px 0 0;padding:0}
+.uses li{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:4px 20px;padding:15px 0;border-top:2px solid var(--ink)}
+.uses b{font-weight:700;font-size:18px}
+@media(max-width:700px){.show{grid-template-columns:minmax(0,1fr)}.uses li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pad"><div class="wrap show">
+  <figure id="homePhoto"></figure>
+  <div class="t">
+    <h2>Thin, bendable cane in tied bundles</h2>
+    <p>The bundles in this photo are all 2 mm cane. It is thin enough to loop, wrap and weave by hand. Need another thickness? Tell us the size and we will check for you.</p>
+    <ul class="uses">
+      <li><b>Weaving</b><span>Chair seats, backs and woven panels</span></li>
+      <li><b>Basketry</b><span>Baskets, trays, planters and lampshades</span></li>
+      <li><b>Binding</b><span>Wrapping and tightening furniture joints</span></li>
+      <li><b>Repair</b><span>Replacing worn strands on old cane pieces</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.city{background:var(--sun)}
+.city .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:end}
+.hi{font:600 clamp(46px,8vw,104px)/1.12 "Anek Devanagari","Nirmala UI",sans-serif}
+.city .t{display:grid;gap:18px}
+@media(max-width:700px){.city .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="city pad"><div class="wrap">
+  <div class="hi" lang="hi">बाँस बरेली</div>
+  <div class="t"><h2>From a city named for this trade</h2><p>People still call the city Baans Bareilly, bamboo Bareilly, after its cane and bamboo market. We have worked here since <span class="yr">1959</span>.</p></div>
+</div></section>
+
+<style>
+.steps{list-style:none;counter-reset:s;margin:36px 0 34px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.steps li{counter-increment:s;display:grid;gap:8px;align-content:start}
+.steps li::before{content:counter(s);font-weight:800;font-stretch:125%;font-size:60px;line-height:1;color:var(--pink)}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:52px minmax(0,1fr)}.steps li::before{grid-row:span 2;font-size:48px}}
+</style>
+<section class="pad"><div class="wrap">
+  <h2>How to order</h2>
+  <ol class="steps">
+    <li><h3>Send your size</h3><p>Message us the thickness in mm, the quantity and what you are making.</p></li>
+    <li><h3>Check the cane</h3><p>Ask for photos of the bundles, the current price and what is available.</p></li>
+    <li><h3>Settle the order</h3><p>Agree payment and collection with us by phone or WhatsApp.</p></li>
+  </ol>
+  <a class="btn" href="#contact">Write an enquiry</a>
+</div></section>
+</div>
+
+<!-- ============ PAGE 2: OUR CANE ============ -->
+<div id="p-cane" class="page" hidden>
+<style>
+.gauge{background:var(--sun);overflow:hidden}
+.gauge .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.gauge .stage{height:min(74vh,640px);min-height:440px}
+.gauge .t{display:grid;gap:20px;padding-block:44px}
+.mm{font-weight:800;font-stretch:125%;font-size:clamp(68px,10vw,124px);line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.gauge label{font-weight:650}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--ink)}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--ink)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-13px;border-radius:50%;background:var(--pink);border:4px solid #fff}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--pink);border:4px solid #fff}
+.gauge small{font-size:15px}
+@media(max-width:800px){.gauge .wrap{grid-template-columns:minmax(0,1fr);gap:0}.gauge .t{padding-block:34px 0}.gauge .stage{height:380px;min-height:0}}
+</style>
+<section class="gauge"><div class="wrap">
+  <div class="t">
+    <h1>Find the thickness you need</h1>
+    <div><div class="mm"><span id="mmv">10</span> mm</div><p id="use" aria-live="polite" style="min-height:3.1em;font-size:19px"></p></div>
+    <div><label for="mm">Slide to compare cane with a pencil</label><input type="range" id="mm" min="2" max="25" value="10"></div>
+    <div><a class="btn" id="mmask" href="https://wa.me/919557055320">Ask for 10 mm cane</a></div>
+    <small>Uses are a general guide. Message us to confirm which sizes are available.</small>
+  </div>
+  <div class="stage" id="s-gauge" role="img" aria-label="3D view of three cut canes at the chosen thickness beside a 7 mm pencil. Drag to turn."></div>
+</div></section>
+
+<style>
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.pics figure{margin:0}.pics .im{aspect-ratio:4/5;border-radius:6px;overflow:hidden}
+.pics img,.pics svg{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{padding-top:10px;font-weight:600}
+@media(max-width:900px){.pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="pad"><div class="wrap"><h2>Our bundles</h2><div class="pics" id="pics"></div></div></section>
+
+<style>
+.tell{background:var(--aqua)}
+.tell .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,6vw,88px)}
+.tell .l{display:grid;gap:22px;align-content:start;justify-items:start}
+dl{margin:0}dl div{padding:16px 0;border-top:2px solid var(--ink)}dt{font-weight:700;font-size:20px}dd{margin:2px 0 0}
+@media(max-width:700px){.tell .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="tell pad"><div class="wrap">
+  <div class="l"><h2>Four details get you a faster answer</h2><a class="btn" href="#contact">Write an enquiry</a></div>
+  <dl>
+    <div><dt>Thickness</dt><dd>In millimetres. Measure the old strand if you are repairing something.</dd></div>
+    <div><dt>Quantity</dt><dd>In kilograms or number of bundles.</dd></div>
+    <div><dt>Use</dt><dd>Weaving, binding, baskets or frames. Each needs cane that bends differently.</dd></div>
+    <div><dt>Your city</dt><dd>So we can discuss collection or transport.</dd></div>
+  </dl>
+</div></section>
+</div>
+
+<!-- ============ PAGE 3: CONTACT ============ -->
+<div id="p-contact" class="page" hidden>
+<style>
+.ct{background:var(--pink);color:#fff;overflow:hidden}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:20px}
+.ct .t{display:grid;gap:24px;padding-block:48px}
+.ct .big{font-weight:750;font-stretch:115%;font-size:clamp(30px,4.6vw,52px);line-height:1.1;text-decoration:none;white-space:nowrap}
+.ct address{font-style:normal;font-size:19px}.ct .btn{background:var(--sun);color:var(--ink)}.ct .btn:hover{background:#ffd55f}.ct .btn.alt{background:#fff}
+.ct :focus-visible{outline-color:#fff}.mail{overflow-wrap:anywhere;font-size:19px}
+.ct .stage{height:min(66vh,560px);min-height:400px}
+@media(max-width:800px){.ct .wrap{grid-template-columns:minmax(0,1fr);gap:0}.ct .t{padding-block:36px 0}.ct .stage{height:340px;min-height:0}}
+</style>
+<section class="ct"><div class="wrap">
+  <div class="t">
+    <h1>Call, message or visit us in Bareilly</h1>
+    <div><a class="big" href="tel:+919557055320">95570 55320</a><div>Phone and WhatsApp</div></div>
+    <a class="mail" href="mailto:Capitalcaneindustries@gmail.com">Capitalcaneindustries<wbr>@gmail.com</a>
+    <address>234, Kankar Tola, Old City<br>Near Kot Kabristan, Bareilly 243005<br>Uttar Pradesh</address>
+    <div class="row"><a class="btn wa" href="https://wa.me/919557055320">Ask on WhatsApp</a><a class="btn alt" href="https://maps.google.com/maps?q=28.3655466%2C79.4333405&z=17&hl=en">Open in Google Maps</a></div>
+  </div>
+  <div class="stage" id="s-ball" role="img" aria-label="3D woven cane ball. Drag to turn it."></div>
+</div></section>
+
+<style>
+.enq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(28px,6vw,88px);align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+form label{display:grid;gap:6px;font-weight:600}form .w{grid-column:1/-1}
+form input,form textarea{width:100%;min-height:50px;padding:11px 13px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:17px/1.4 "Anek Latin",sans-serif}
+textarea{resize:vertical}
+.msg{background:#d9f5df;border-radius:6px;padding:22px;display:grid;gap:18px}
+.msg pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+@media(max-width:760px){.enq{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pad"><div class="wrap enq">
+  <div><h2>Write your enquiry</h2>
+  <form id="f">
+    <label for="name">Your name<input id="name" autocomplete="name"></label>
+    <label for="town">City<input id="town" autocomplete="address-level2"></label>
+    <label for="size">Thickness in mm<input id="size" inputmode="decimal"></label>
+    <label for="qty">Quantity<input id="qty"></label>
+    <label class="w" for="note">What are you making?<textarea id="note" rows="3"></textarea></label>
+  </form></div>
+  <div class="msg"><h3>Your message</h3><pre id="out"></pre><a class="btn" id="send" href="https://wa.me/919557055320">Open in WhatsApp</a><span style="font-size:15px">You can check it in WhatsApp before you send.</span></div>
+</div></section>
+</div>
+</main>
+
+<style>
+footer{background:var(--ink);color:#fff;padding-block:44px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 48px}
+footer b{font-size:20px;font-stretch:115%}footer a{display:inline-block;padding:4px 0;overflow-wrap:anywhere}footer :focus-visible{outline-color:#fff}
+</style>
+<footer><div class="wrap">
+  <div><b>Indian Cane Industries</b><br>Since <span class="yr">1959</span></div>
+  <div>234, Kankar Tola, Old City, near Kot Kabristan<br>Bareilly 243005, Uttar Pradesh</div>
+  <div><a href="tel:+919557055320">95570 55320</a><br><a href="mailto:Capitalcaneindustries@gmail.com">Capitalcaneindustries@gmail.com</a></div>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+/* ---------- EDIT HERE ---------- */
+const SINCE = '1959';
+const PHONE = '919557055320';
+// Put photos in the images folder and add their names here. The first one also shows on the home page.
+const PHOTOS = [
+  {src:'images/cane-1.jpg', text:'2 mm cane bundles'},
+  {src:'', text:'Photo coming soon'},
+  {src:'', text:'Photo coming soon'},
+  {src:'', text:'Photo coming soon'},
+];
+/* ------------------------------- */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const wa = t => `https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+$$('.yr').forEach(e => e.textContent = SINCE);
+$$('.wa').forEach(e => e.href = wa('Hello Indian Cane Industries, I would like to ask about your cane.'));
+
+/* photos, with a drawn coil where one is missing */
+const coil = (bg, k) => { let s = '';
+  for (let i = 0; i < 17; i++) { const r = 34 + i * 7.2, w = Math.sin(i * 2.3 + k) * 5;
+    s += `<ellipse cx="${200 + w}" cy="${250 + w * .7}" rx="${r}" ry="${r * 1.22}" transform="rotate(${w * 1.6} 200 250)" stroke="${['#c98a45','#e6b26d','#b87636','#f0c688'][(i + k) % 4]}"/>`; }
+  for (const a of [35, 155, 275]) s += `<g transform="rotate(${a} 200 250)"><path d="M228 243h134M228 251h134M228 259h134" stroke="#8a5222" stroke-width="6"/></g>`;
+  return `<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="${bg}"/><g fill="none" stroke-width="5.6">${s}</g></svg>`; };
+const pic = (p, i) => { const f = document.createElement('figure'), d = document.createElement('div'), c = document.createElement('figcaption');
+  d.className = 'im';
+  if (p.src) { const m = new Image(); m.src = p.src; m.alt = p.text; d.append(m); } else d.innerHTML = coil(['#d3144f','#4fd0ee','#d3144f','#0d2a3d'][i % 4], i);
+  c.textContent = p.text; f.append(d, c); return f; };
+$('#pics').append(...PHOTOS.map(pic));
+{ const m = new Image(); m.src = PHOTOS[0].src; m.alt = PHOTOS[0].text; $('#homePhoto').append(m); }
+
+/* pages */
+const PAGES = ['home', 'cane', 'contact'];
+const go = first => { const h = location.hash.slice(1), p = PAGES.includes(h) ? h : 'home';
+  PAGES.forEach(x => $('#p-' + x).hidden = x !== p);
+  $$('nav a').forEach(a => a.hash === '#' + p ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  if (first !== true) scrollTo(0, 0); };
+addEventListener('hashchange', go); go(true);
+
+/* enquiry */
+const F = ['name', 'town', 'size', 'qty', 'note'];
+const compose = () => { const v = Object.fromEntries(F.map(i => [i, $('#' + i).value.trim()]));
+  const t = ['Hello Indian Cane Industries,', v.name || v.town ? `This is ${v.name || 'a customer'}${v.town ? ' from ' + v.town : ''}.` : '',
+    `I need ${v.size ? v.size.replace(/\s*mm$/i, '') + ' mm ' : ''}cane.`, v.qty && 'Quantity: ' + v.qty, v.note && 'For: ' + v.note, 'Please share availability and price.'].filter(Boolean).join('\n');
+  $('#out').textContent = t; $('#send').href = wa(t); };
+$('#f').addEventListener('input', compose); $('#f').addEventListener('change', compose);
+$('#f').addEventListener('submit', e => e.preventDefault()); compose();
+
+/* thickness */
+let setGauge = () => {};
+const gauge = () => { const d = +$('#mm').value; $('#mmv').textContent = d;
+  $('#use').textContent = d < 5 ? 'Weaving, binding and wrapping joints. Bends easily by hand.' : d < 10 ? 'Basket uprights, trays and lampshade frames.' : d < 18 ? 'Furniture trims, arm loops and curved details.' : 'Chair, sofa and table frames that carry weight.';
+  $('#mmask').textContent = `Ask for ${d} mm cane`; $('#mmask').href = wa(`Hello Indian Cane Industries, I need ${d} mm cane. Please share availability and price.`); setGauge(d); };
+$('#mm').addEventListener('input', gauge); $('#mm').addEventListener('change', gauge); gauge();
+
+/* ---------- 3D ---------- */
+const T = window.THREE, TAU = Math.PI * 2;
+const rnd = (() => { let s = 7; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
+
+function stage(host, {z = 7.4, y = .5, tilt = .1, floor = -2.1, spin = .22} = {}) {
+  const r = new T.WebGLRenderer({antialias: true, alpha: true});
+  r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.outputEncoding = T.sRGBEncoding;
+  r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; host.append(r.domElement);
+  const sc = new T.Scene(), cam = new T.PerspectiveCamera(36, 1, .1, 60), g = new T.Group();
+  cam.position.set(0, y, z); cam.lookAt(0, 0, 0); sc.add(g);
+  sc.add(new T.HemisphereLight(0xffffff, 0xd9a878, .72));
+  const sun = new T.DirectionalLight(0xfff3dc, 1.05); sun.position.set(-1.3, 7.5, 3.6); sun.castShadow = true;
+  sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -.0006; sun.shadow.normalBias = .02;
+  Object.assign(sun.shadow.camera, {left: -4, right: 4, top: 4, bottom: -4, near: 1, far: 18}); sc.add(sun);
+  const pl = new T.Mesh(new T.PlaneGeometry(30, 30), new T.ShadowMaterial({opacity: .2})); pl.rotation.x = -Math.PI / 2; pl.position.y = floor; pl.receiveShadow = true; sc.add(pl);
+  const st = {g, sc, cam, tick: null, dirty: true}; let ry = -.35, rx = tilt, down = null, vis = false, last = 0, clock = 0, v = 0;
+  const size = () => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; r.setSize(w, h, false); cam.aspect = w / h;
+    cam.fov = w / h < .95 ? 2 * Math.atan(Math.tan(18 * Math.PI / 180) * .95 / (w / h)) * 180 / Math.PI : 36; cam.updateProjectionMatrix(); st.dirty = true; };
+  const ro = new ResizeObserver(size); ro.observe(host);
+  const io = new IntersectionObserver(e => { const n = e[e.length - 1].isIntersecting; if (n && !vis) { vis = true; last = 0; requestAnimationFrame(loop); } vis = n; }); io.observe(host);
+  host.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY]; host.setPointerCapture(e.pointerId); });
+  host.addEventListener('pointermove', e => { if (!down) return; v = (e.clientX - down[0]) * .009; ry += v; rx = Math.max(-.35, Math.min(.9, rx + (e.clientY - down[1]) * .005)); down = [e.clientX, e.clientY]; st.dirty = true; });
+  for (const n of ['pointerup', 'pointercancel']) host.addEventListener(n, () => down = null);
+  function loop(t) { if (!vis) return; const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t; clock += dt;
+    if (!down && !still) { ry += spin * dt + v; v *= .94; st.dirty = true; }
+    if (st.tick && st.tick(dt, clock)) st.dirty = true;
+    if (st.dirty) { g.rotation.set(rx, ry, 0); r.render(sc, cam); st.dirty = false; }
+    requestAnimationFrame(loop); }
+  return st;
+}
+
+/* Many canes, each a tube around a centre line. A shape is a function (cane, 0..1) -> point. */
+const N = 44, S = 130, R = 6, H = N / 2;
+const jit = Array.from({length: N}, () => [rnd() * TAU, Math.sqrt(rnd()), rnd(), rnd()]);
+const SH = {
+  bundle(i, t) {
+    if (i >= N - 6) { const a = t * TAU * 1.02 + i, k = i - (N - 6), y = (k < 3 ? .95 : -.95) + (k % 3) * .085 + Math.sin(a) * .06; return [Math.cos(a) * .99, y, Math.sin(a) * .41]; }
+    const [p, q, w] = jit[i], a = t * TAU * .985 + p, c = Math.cos(a), s = Math.sin(a), tw = p * 3 + a * (w > .5 ? 1 : -1), o = q * .33;
+    const m = .6 + o * Math.cos(tw) + .03 * Math.sin(a * 5 + p);
+    return [Math.sign(c) * Math.pow(Math.abs(c), .72) * m, s * (1.72 + o * Math.cos(tw)), o * Math.sin(tw) + .03 * Math.cos(a * 4 + p)];
+  },
+  weave(i, t) {
+    const sp = .155, u = i % H, off = (u - (H - 1) / 2) * sp, L = 1.95 + jit[i][2] * .16, s = (t * 2 - 1) * L, q = s / sp + (H - 1) / 2;
+    const e = Math.abs(s) > (H / 2) * sp ? 0 : 1, h = .052 * Math.cos(Math.PI * (q + u)) * e * (i < H ? 1 : -1);
+    const x = i < H ? off : s, y = i < H ? s : off; return [x, y, h + .3 - .13 * (x * x + y * y) * .6];
+  },
+  basket(i, t) {
+    const st = 20, hoops = 20, prof = p => p < .28 ? [p / .28 * 1.02, -1.55 + .1 * (p / .28) ** 4] : (k => [1.02 + .5 * Math.sin(k * 1.45), -1.45 + 1.85 * k])((p - .28) / .72);
+    if (i < st) { const a = i / st * TAU, [r, y] = prof(.03 + t * .97), k = (.03 + t * .97) * hoops, o = -.045 * Math.cos(Math.PI * (k + i)); return [Math.cos(a) * (r + o), y, Math.sin(a) * (r + o)]; }
+    if (i < st + hoops) { const k = i - st + 1, a = t * TAU * 1.01 + jit[i][0], [r, y] = prof(k / hoops), o = .045 * Math.cos(st / 2 * a + k * Math.PI); return k === hoops ? [Math.cos(a) * (r + .03), y, Math.sin(a) * (r + .03)] : [Math.cos(a) * (r + o), y, Math.sin(a) * (r + o)]; }
+    const k = i - st - hoops, a = Math.PI * t, w = a * 9 + k * TAU / 4; return [Math.cos(a) * (1.5 + .06 * Math.cos(w)), .1 + Math.sin(a) * (1.75 + .06 * Math.cos(w)), .06 * Math.sin(w)];
+  }
+};
+/* woven ball: seven canes on each of six rings that pass over and under each other */
+{ const p = (1 + Math.sqrt(5)) / 2, V3 = (x, y, z) => new T.Vector3(x, y, z).normalize();
+  if (T) { const n = [V3(0, 1, p), V3(0, 1, -p), V3(1, p, 0), V3(1, -p, 0), V3(p, 0, 1), V3(-p, 0, 1)];
+    const c = n.map((v, i) => { const u = v.clone().cross(n[(i + 1) % 6]).normalize(); return {v, u, w: v.clone().cross(u)}; });
+    const h = (i, d) => Math.sign(Math.cos(5 * Math.atan2(d.dot(c[i].w), d.dot(c[i].u))));
+    let sg = c.map(() => 1), best = -1;
+    for (let b = 0; b < 64; b++) { const s = c.map((_, i) => b >> i & 1 ? 1 : -1); let ok = 0;
+      for (let i = 0; i < 6; i++) for (let j = 0; j < i; j++) { const d = n[i].clone().cross(n[j]).normalize(); if (h(i, d) * s[i] !== h(j, d) * s[j]) ok++; }
+      if (ok > best) { best = ok; sg = s; } }
+    SH.ball = (i, t) => { const k = i % 6, l = (Math.floor(i / 6) % 7 - 3) * .098, a = t * TAU * 1.004, {v, u, w} = c[k], r = 1.62 + .1 * Math.cos(5 * a) * sg[k], q = Math.sqrt(r * r - l * l);
+      return ['x', 'y', 'z'].map(m => (u[m] * Math.cos(a) + w[m] * Math.sin(a)) * q + v[m] * l); }; } }
+
+function canes(st, shape, rad = .046, count = N) {
+  const bake = f => { const a = new Float32Array(count * S * 3); for (let i = 0; i < count; i++) for (let j = 0; j < S; j++) a.set(f(i, j / (S - 1)), (i * S + j) * 3); return a; };
+  const made = {}, get = k => made[k] || (made[k] = bake(SH[k]));
+  let cur = get(shape).slice(), from = cur, to = cur, m = 1;
+  const nv = count * S * R, pos = new Float32Array(nv * 3), nor = new Float32Array(nv * 3), col = new Float32Array(nv * 3), idx = [];
+  const tone = ['#dca25c', '#c98743', '#eabb7c', '#b97534', '#d99a55', '#f0c98f'].map(c => new T.Color(c).convertSRGBToLinear());
+  for (let i = 0; i < count; i++) { const c = tone[Math.floor(jit[i % N][3] * 6)], ph = Math.floor(jit[i % N][2] * 22);
+    for (let j = 0; j < S; j++) { const d = (j + ph) % 26 === 0 ? .5 : 1; for (let k = 0; k < R; k++) { const v = (i * S + j) * R + k; col.set([c.r * d, c.g * d, c.b * d], v * 3);
+      if (j < S - 1) { const b = v + R, n = k === R - 1 ? 1 - R : 1; idx.push(v, v + n, b, b, v + n, b + n); } } } }
+  const geo = new T.BufferGeometry(), A = (n, a) => geo.setAttribute(n, new T.BufferAttribute(a, 3)); A('position', pos); A('normal', nor); A('color', col); geo.setIndex(idx);
+  const cs = Array.from({length: R}, (_, k) => [Math.cos(k / R * TAU), Math.sin(k / R * TAU)]);
+  const skin = () => { for (let i = 0; i < count; i++) { let nx = .31, ny = .52, nz = .79;
+      for (let j = 0; j < S; j++) { const o = (i * S + j) * 3, a = (i * S + Math.max(0, j - 1)) * 3, b = (i * S + Math.min(S - 1, j + 1)) * 3;
+        let x = cur[b] - cur[a], y = cur[b + 1] - cur[a + 1], z = cur[b + 2] - cur[a + 2], l = Math.hypot(x, y, z) || 1; x /= l; y /= l; z /= l;
+        const d = nx * x + ny * y + nz * z; nx -= d * x; ny -= d * y; nz -= d * z; l = Math.hypot(nx, ny, nz) || 1; nx /= l; ny /= l; nz /= l;
+        const bx = y * nz - z * ny, by = z * nx - x * nz, bz = x * ny - y * nx;
+        for (let k = 0; k < R; k++) { const [c, s] = cs[k], v = ((i * S + j) * R + k) * 3, X = nx * c + bx * s, Y = ny * c + by * s, Z = nz * c + bz * s;
+          nor[v] = X; nor[v + 1] = Y; nor[v + 2] = Z; pos[v] = cur[o] + X * rad; pos[v + 1] = cur[o + 1] + Y * rad; pos[v + 2] = cur[o + 2] + Z * rad; } } }
+    geo.attributes.position.needsUpdate = geo.attributes.normal.needsUpdate = true; };
+  skin();
+  const mesh = new T.Mesh(geo, new T.MeshStandardMaterial({vertexColors: true, roughness: .5, side: T.DoubleSide})); mesh.castShadow = mesh.receiveShadow = true; mesh.frustumCulled = false; st.g.add(mesh);
+  return { to(k) { from = cur.slice(); to = get(k); m = still ? .999 : 0; },
+    step(dt) { if (m >= 1) return false; m = Math.min(1, m + dt / 2.4 + (still ? 1 : 0));
+      for (let i = 0; i < count; i++) { const q = Math.max(0, Math.min(1, m * 1.6 - .6 * ((i * 7) % count) / count)), e = q < .5 ? 4 * q ** 3 : 1 - ((2 - 2 * q) ** 3) / 2, arc = Math.sin(e * Math.PI) * .35;
+        for (let j = 0; j < S * 3; j += 3) { const o = i * S * 3 + j; for (let c = 0; c < 3; c++) cur[o + c] = from[o + c] + (to[o + c] - from[o + c]) * e; cur[o + 2] += arc * Math.sin(j / S + i); } }
+      skin(); return true; } };
+}
+
+const build = {
+  's-hero'(h) { const st = stage(h, {z: 7.5, y: .9}), c = canes(st, 'bundle'); let auto = still ? [] : [[1.6, 'weave'], [6.2, 'basket']];
+    const pick = k => { c.to(k); $$('.pick button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === k)); };
+    st.tick = (dt, t) => { if (auto[0] && t > auto[0][0]) pick(auto.shift()[1]); return c.step(dt); };
+    $$('.pick button').forEach(b => b.addEventListener('click', () => { auto = []; pick(b.dataset.f); })); },
+  's-ball'(h) { const st = stage(h, {z: 6.6, y: .6, floor: -1.9}), c = canes(st, 'ball', .046, 42); st.tick = dt => c.step(dt); },
+  's-gauge'(h) { const st = stage(h, {z: 11, y: 5.2, tilt: 0, floor: -2.6, spin: .12});
+    const cv = document.createElement('canvas'); cv.width = cv.height = 256; const x = cv.getContext('2d'); x.fillStyle = '#f3d6a4'; x.fillRect(0, 0, 256, 256);
+    for (let i = 0; i < 520; i++) { const a = rnd() * TAU, r = Math.sqrt(rnd()) * 118; x.fillStyle = r > 100 ? '#a8703a' : '#bf8c55'; x.beginPath(); x.arc(128 + Math.cos(a) * r, 128 + Math.sin(a) * r, 1.4 + rnd() * 1.8, 0, TAU); x.fill(); }
+    const tx = new T.CanvasTexture(cv); tx.encoding = T.sRGBEncoding;
+    const mat = (c, r = .45) => new T.MeshStandardMaterial({color: new T.Color(c).convertSRGBToLinear(), roughness: r});
+    const add = (geo, m, p, y = 0) => { const o = new T.Mesh(geo, m); o.position.y = y; o.castShadow = o.receiveShadow = true; p.add(o); return o; };
+    /* 1 unit = 10 mm */
+    const rods = [4.3, 3.7, 3.1].map((L, k) => { const g = new T.Group(), pts = [], nodes = [.27 + k * .06, .68 + k * .05];
+      for (let j = 0; j <= 90; j++) { const q = j / 90; let r = .5; for (const n of nodes) r += .035 * Math.exp(-(((q - n) * 70) ** 2)); pts.push(new T.Vector2(r, q * L)); }
+      add(new T.LatheGeometry(pts, 48), mat(['#dba058', '#e8b672', '#cd8e48'][k]), g);
+      for (const n of nodes) { const o = add(new T.TorusGeometry(.525, .014, 8, 48), mat('#8a5526'), g, n * L); o.rotation.x = Math.PI / 2; }
+      const cap = add(new T.CircleGeometry(.5, 48), new T.MeshStandardMaterial({map: tx, roughness: .8}), g, L); cap.rotation.x = -Math.PI / 2;
+      g.position.y = -2.6; st.g.add(g); return g; });
+    const pen = new T.Group(); add(new T.CylinderGeometry(.35, .35, 3.4, 6), mat('#d3144f', .35), pen, 1.7);
+    add(new T.CylinderGeometry(.1, .33, .75, 24), mat('#f1cf9b', .8), pen, 3.77); add(new T.ConeGeometry(.1, .24, 24), mat('#22303a'), pen, 4.26);
+    pen.position.y = -2.6; st.g.add(pen);
+    let d = +$('#mm').value, want = d; const put = () => { const w = d / 10; rods.forEach((g, k) => { g.scale.set(w, 1, w); g.position.x = [-.5, .5, 0][k] * w - .45; g.position.z = [-.29, -.29, .58][k] * w; }); pen.position.x = w + .35; }; put();
+    setGauge = n => { want = n; }; st.tick = dt => { if (Math.abs(want - d) < .01) return false; d += (want - d) * (still ? 1 : Math.min(1, dt * 9)); put(); return true; }; }
+};
+for (const id in build) { const h = $('#' + id); let done = false;
+  const wake = new IntersectionObserver(e => { if (done || !e.some(x => x.isIntersecting)) return; done = true; wake.disconnect();
+    try { build[id](h); } catch (err) { h.innerHTML = coil('none', 1); h.firstChild.style.cssText = 'width:100%;height:100%'; } }); wake.observe(h); }
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
