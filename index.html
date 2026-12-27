@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Indian Cane Industries</title>
-<meta name="claude:search" content="Business website for Indian Cane Industries, a cane supplier in Bareilly. Three pages: home, cane and contact. Visitors turn a 3D cane bundle that weaves itself into a sheet and a basket, compare cane thickness with a pencil in 3D, and write a WhatsApp enquiry. Bright aqua, marigold and pink. Also a rattan shop site or company landing page.">
+<meta name="claude:search" content="Business website for Indian Cane Industries, a cane supplier in Bareilly. Three pages: home, cane and contact. The home page introduces the owner with a photo. Visitors turn a 3D cane bundle that weaves itself into a sheet and a basket, compare cane thickness with a pencil in 3D, and write a WhatsApp enquiry. Bright aqua, marigold and pink. Also a rattan shop site or company landing page.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600&family=Anek+Latin:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <style>
@@ -102,6 +102,25 @@ nav a:hover{background:#dff6fc}nav a[aria-current]{background:var(--sun)}
 <section class="city pad"><div class="wrap">
   <div class="hi" lang="hi">बाँस बरेली</div>
   <div class="t"><h2>From a city named for this trade</h2><p>People still call the city Baans Bareilly, bamboo Bareilly, after its cane and bamboo market. We have worked here since <span class="yr">1960</span>.</p></div>
+</div></section>
+
+<style>
+.own{background:var(--aqua)}
+.own .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:end}
+.own img{width:100%;height:auto;max-height:620px;object-fit:cover;object-position:50% 0}
+.own .wrap{padding-top:clamp(40px,6vw,80px)}
+.own .t{display:grid;gap:20px;justify-items:start;align-self:center;padding-bottom:clamp(40px,6vw,80px)}
+.own .nm{font-weight:700;font-size:22px}.own p{font-size:19px;max-width:44ch}
+@media(max-width:700px){.own .wrap{grid-template-columns:minmax(0,1fr)}.own .t{order:-1;padding-bottom:0}}
+</style>
+<section class="own"><div class="wrap">
+  <img src="images/owner.jpg" width="1000" height="1179" loading="lazy" alt="Owner of Indian Cane Industries">
+  <div class="t">
+    <h2>Meet the owner</h2>
+    <div class="nm" id="owner" hidden></div>
+    <p>Our business has supplied cane from Kankar Tola since <span class="yr">1960</span>. Call or message us to talk about the cane you need.</p>
+    <div class="row"><a class="btn" href="tel:+919557055320">Call 95570 55320</a><a class="btn alt wa" href="https://wa.me/919557055320">Ask on WhatsApp</a></div>
+  </div>
 </div></section>
 
 <style>
@@ -240,6 +259,7 @@ footer b{font-size:20px;font-stretch:115%}footer a{display:inline-block;padding:
 {
 /* ---------- EDIT HERE ---------- */
 const SINCE = '1960';
+const OWNER = ''; // owner's name, shown under "Meet the owner"
 const PHONE = '919557055320';
 // Put photos in the images folder and add their names here. The first one also shows on the home page.
 const PHOTOS = [
@@ -255,6 +275,8 @@ const wa = t => `https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
 $$('.yr').forEach(e => e.textContent = SINCE);
 $$('.wa').forEach(e => e.href = wa('Hello Indian Cane Industries, I would like to ask about your cane.'));
+
+if (OWNER) { $('#owner').textContent = OWNER; $('#owner').hidden = false; }
 
 /* photos, with a drawn coil where one is missing */
 const coil = (bg, k) => { let s = '';
