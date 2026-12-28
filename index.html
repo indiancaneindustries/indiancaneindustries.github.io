@@ -22,6 +22,8 @@ p{margin:0;max-width:60ch}a{color:inherit}img{display:block;max-width:100%}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .stage{position:relative;touch-action:pan-y;cursor:grab}.stage:active{cursor:grabbing}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ic{display:inline-block;flex:none;width:1.15em;height:1.15em;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;vertical-align:-.2em;margin-right:.5em}
+.ic.w{--m:url(images/icons/whatsapp.svg)}.ic.p{--m:url(images/icons/phone.svg)}.ic.e{--m:url(images/icons/envelope.svg)}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -60,8 +62,8 @@ nav a:hover{background:#dff6fc}nav a[aria-current]{background:var(--sun)}
 <section class="hero"><div class="wrap">
   <div class="txt">
     <h1>Bareilly cane, sold by the bundle since <span class="yr">1959</span></h1>
-    <p>Indian Cane Industries supplies cane for weaving, basketry and furniture from Kankar Tola in the old city.</p>
-    <div class="row"><a class="btn wa" href="https://wa.me/919557055320">Ask on WhatsApp</a><a class="btn alt" href="#cane">See our cane</a></div>
+    <p>Indian Cane Industries supplies cane wire, dry cane sticks and baskets from Kankar Tola in the old city.</p>
+    <div class="row"><a class="btn wa" href="https://wa.me/919557055320"><i class="ic w" aria-hidden="true"></i>Ask on WhatsApp</a><a class="btn alt" href="#cane">See our cane</a></div>
   </div>
   <div>
     <div class="stage" id="s-hero" role="img" aria-label="3D model of a cane bundle that weaves into a sheet and then a basket. Drag to turn it."></div>
@@ -81,8 +83,8 @@ nav a:hover{background:#dff6fc}nav a[aria-current]{background:var(--sun)}
 <section class="pad"><div class="wrap show">
   <figure id="homePhoto"></figure>
   <div class="t">
-    <h2>Thin, bendable cane in tied bundles</h2>
-    <p>The tied bundles in this photo are 2 mm cane. It is thin enough to loop, wrap and weave by hand. Need another thickness? Tell us the size and we will check for you.</p>
+    <h2>100% dry cane sticks, 10 mm</h2>
+    <p>The tied bundles in this photo are 10 mm dry cane sticks. We also supply cane wire in 2, 3 and 4 mm, and cane baskets in 20, 22 and 24 inch.</p>
     <ul class="uses">
       <li><b>Weaving</b><span>Chair seats, backs and woven panels</span></li>
       <li><b>Basketry</b><span>Baskets, trays, planters and lampshades</span></li>
@@ -115,13 +117,13 @@ nav a:hover{background:#dff6fc}nav a[aria-current]{background:var(--sun)}
 @media(max-width:700px){.own .wrap{grid-template-columns:minmax(0,1fr)}.own .t{order:-1;padding-bottom:0}}
 </style>
 <section class="own"><div class="wrap">
-  <img src="images/owner.jpg" width="1000" height="1179" loading="lazy" alt="Owner of Indian Cane Industries">
+  <img src="images/owner.jpg" width="1102" height="1300" loading="lazy" alt="Azhar Ali, owner of Indian Cane Industries">
   <div class="t">
     <h2>Meet the owner</h2>
     <div class="nm" id="owner" hidden></div>
-    <p>Our business has supplied cane from Kankar Tola since <span class="yr">1959</span>. Call or message us to talk about the cane you need.</p>
+    <p>We are the third generation running this family business, which has supplied cane from Kankar Tola since <span class="yr">1959</span>.</p>
     <dl><div><dt>Years of experience</dt><dd>30</dd></div><div><dt>Employees</dt><dd>25</dd></div></dl>
-    <div class="row"><a class="btn" href="tel:+919557055320">Call 95570 55320</a><a class="btn alt wa" href="https://wa.me/919557055320">Ask on WhatsApp</a></div>
+    <div class="row"><a class="btn" href="tel:+919557055320"><i class="ic p" aria-hidden="true"></i>Call 95570 55320</a><a class="btn alt wa" href="https://wa.me/919557055320"><i class="ic w" aria-hidden="true"></i>Ask on WhatsApp</a></div>
   </div>
 </div></section>
 
@@ -134,7 +136,7 @@ nav a:hover{background:#dff6fc}nav a[aria-current]{background:var(--sun)}
 <section class="pad"><div class="wrap">
   <h2>How to order</h2>
   <ol class="steps">
-    <li><h3>Send your size</h3><p>Message us the thickness in mm, the quantity and what you are making.</p></li>
+    <li><h3>Send your size</h3><p>Message us the item, the size, the quantity and what you are making.</p></li>
     <li><h3>Check the cane</h3><p>Ask for photos of the bundles, the current price and what is available.</p></li>
     <li><h3>Settle the order</h3><p>Agree payment and collection with us by phone or WhatsApp.</p></li>
   </ol>
@@ -164,7 +166,7 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
     <h1>Find the thickness you need</h1>
     <div><div class="mm"><span id="mmv">10</span> mm</div><p id="use" aria-live="polite" style="min-height:3.1em;font-size:19px"></p></div>
     <div><label for="mm">Slide to compare cane with a pencil</label><input type="range" id="mm" min="2" max="25" value="10"></div>
-    <div><a class="btn" id="mmask" href="https://wa.me/919557055320">Ask for 10 mm cane</a></div>
+    <div><a class="btn" id="mmask" href="https://wa.me/919557055320">Ask for 10 mm cane stick</a></div>
     <small>Uses are a general guide. Message us to confirm which sizes are available.</small>
   </div>
   <div class="stage" id="s-gauge" role="img" aria-label="3D view of three cut canes at the chosen thickness beside a 7 mm pencil. Drag to turn."></div>
@@ -172,12 +174,12 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 
 <style>
 .pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px;margin-top:34px;grid-auto-flow:dense}
-.pics figure{margin:0;display:flex;flex-direction:column}.pics .wide{grid-column:span 2}.pics .wide .im{aspect-ratio:auto;flex:1;min-height:min(46vw,260px)}.pics .im{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden}
+.pics figure{margin:0;display:flex;flex-direction:column}.pics .wide{grid-column:span 2}.pics .wide .im{aspect-ratio:auto;flex:1;min-height:min(46vw,260px)}.pics .im{background:#fff;position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden}
 .pics img,.pics svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 12px;padding-top:4px;font-weight:650}figcaption a{display:inline-flex;align-items:center;min-height:44px;color:var(--pink)}
 @media(max-width:900px){.pics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="pad"><div class="wrap"><h2>Baskets, cane wire and bundles</h2><div class="pics" id="pics"></div></div></section>
+<section class="pad" style="background:#dff6fc"><div class="wrap"><h2>Baskets, cane wire and dry sticks</h2><div class="pics" id="pics"></div></div></section>
 
 <style>
 .tell{background:var(--aqua)}
@@ -189,7 +191,7 @@ dl{margin:0}dl div{padding:16px 0;border-top:2px solid var(--ink)}dt{font-weight
 <section class="tell pad"><div class="wrap">
   <div class="l"><h2>Four details get you a faster answer</h2><a class="btn" href="#contact">Write an enquiry</a></div>
   <dl>
-    <div><dt>Thickness</dt><dd>In millimetres. Measure the old strand if you are repairing something.</dd></div>
+    <div><dt>Size</dt><dd>Thickness in millimetres, or basket size: 20, 22 or 24 inch. Measure the old strand if you are repairing something.</dd></div>
     <div><dt>Quantity</dt><dd>In kilograms or number of bundles.</dd></div>
     <div><dt>Use</dt><dd>Weaving, binding, baskets or frames. Each needs cane that bends differently.</dd></div>
     <div><dt>Your city</dt><dd>So we can discuss collection or transport.</dd></div>
@@ -212,10 +214,11 @@ dl{margin:0}dl div{padding:16px 0;border-top:2px solid var(--ink)}dt{font-weight
 <section class="ct"><div class="wrap">
   <div class="t">
     <h1>Call, message or visit us in Bareilly</h1>
-    <div><a class="big" href="tel:+919557055320">95570 55320</a><div>Phone and WhatsApp</div></div>
-    <a class="mail" href="mailto:Capitalcaneindustries@gmail.com">Capitalcaneindustries<wbr>@gmail.com</a>
+    <div><a class="big" href="tel:+919557055320"><i class="ic p" aria-hidden="true"></i>95570 55320</a><div><a class="mail wa" href="https://wa.me/919557055320"><i class="ic w" aria-hidden="true"></i>95570 55320 on WhatsApp</a></div></div>
+    <a class="mail" href="mailto:Capitalcaneindustries@gmail.com"><i class="ic e" aria-hidden="true"></i>Capitalcaneindustries<wbr>@gmail.com</a>
     <address>234, Kankar Tola, Old City<br>Near Kot Kabristan, Bareilly 243005<br>Uttar Pradesh</address>
-    <div class="row"><a class="btn wa" href="https://wa.me/919557055320">Ask on WhatsApp</a><a class="btn alt" href="https://maps.google.com/maps?q=28.3655466%2C79.4333405&z=17&hl=en">Open in Google Maps</a></div>
+    <div style="font-size:19px">GSTIN <b>09AHLPA8401F3ZJ</b></div>
+    <div class="row"><a class="btn wa" href="https://wa.me/919557055320"><i class="ic w" aria-hidden="true"></i>Ask on WhatsApp</a><a class="btn alt" href="https://maps.google.com/maps?q=28.3655466%2C79.4333405&z=17&hl=en">Open in Google Maps</a></div>
   </div>
   <div class="stage" id="s-ball" role="img" aria-label="3D woven cane ball. Drag to turn it."></div>
 </div></section>
@@ -224,7 +227,7 @@ dl{margin:0}dl div{padding:16px 0;border-top:2px solid var(--ink)}dt{font-weight
 .enq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(28px,6vw,88px);align-items:start}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
 form label{display:grid;gap:6px;font-weight:600}form .w{grid-column:1/-1}
-form input,form textarea{width:100%;min-height:50px;padding:11px 13px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:17px/1.4 "Anek Latin",sans-serif}
+form input,form select,form textarea{width:100%;min-height:50px;padding:11px 13px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:17px/1.4 "Anek Latin",sans-serif}
 textarea{resize:vertical}
 .msg{background:#d9f5df;border-radius:6px;padding:22px;display:grid;gap:18px}
 .msg pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
@@ -236,7 +239,7 @@ textarea{resize:vertical}
   <form id="f">
     <label for="name">Your name<input id="name" autocomplete="name"></label>
     <label for="town">City<input id="town" autocomplete="address-level2"></label>
-    <label for="size">Thickness in mm<input id="size" inputmode="decimal"></label>
+    <label for="item">Item<select id="item"><option value="">Choose an item</option><option>Cane wire, 2 mm</option><option>Cane wire, 3 mm</option><option>Cane wire, 4 mm</option><option>100% dry cane stick, 10 mm</option><option>Cane basket, 20 inch</option><option>Cane basket, 22 inch</option><option>Cane basket, 24 inch</option><option>Another size</option></select></label>
     <label for="qty">Quantity<input id="qty"></label>
     <label class="w" for="note">What are you making?<textarea id="note" rows="3"></textarea></label>
   </form></div>
@@ -252,8 +255,8 @@ footer b{font-size:20px;font-stretch:115%}footer a{display:inline-block;padding:
 </style>
 <footer><div class="wrap">
   <div><b>Indian Cane Industries</b><br>Since <span class="yr">1959</span></div>
-  <div>234, Kankar Tola, Old City, near Kot Kabristan<br>Bareilly 243005, Uttar Pradesh</div>
-  <div><a href="tel:+919557055320">95570 55320</a><br><a href="mailto:Capitalcaneindustries@gmail.com">Capitalcaneindustries@gmail.com</a></div>
+  <div>234, Kankar Tola, Old City, near Kot Kabristan<br>Bareilly 243005, Uttar Pradesh<br>GSTIN 09AHLPA8401F3ZJ</div>
+  <div><a href="tel:+919557055320"><i class="ic p" aria-hidden="true"></i>95570 55320</a><br><a class="wa" href="https://wa.me/919557055320"><i class="ic w" aria-hidden="true"></i>95570 55320</a><br><a href="mailto:Capitalcaneindustries@gmail.com"><i class="ic e" aria-hidden="true"></i>Capitalcaneindustries@gmail.com</a></div>
 </div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -261,19 +264,19 @@ footer b{font-size:20px;font-stretch:115%}footer a{display:inline-block;padding:
 {
 /* ---------- EDIT HERE ---------- */
 const SINCE = '1959';
-const OWNER = ''; // owner's name, shown under "Meet the owner"
+const OWNER = 'Azhar Ali'; // owner's name, shown under "Meet the owner"
 const PHONE = '919557055320';
 // Put photos in the images folder and add them here. wide:true makes a photo two columns wide.
 const PHOTOS = [
-  {src:'images/basket-22-inch.jpg', text:'22 inch basket'},
+  {src:'images/basket.jpg', text:'Baskets: 20, 22 and 24 inch', ask:'cane baskets (20, 22 or 24 inch)'},
   {src:'images/cane-wire-4mm.jpg', text:'4 mm cane wire', wide:true},
   {src:'images/cane-wire-3mm.jpg', text:'3 mm cane wire'},
   {src:'images/cane-wire-2mm-a.jpg', text:'2 mm cane wire'},
   {src:'images/cane-wire-2mm-b.jpg', text:'2 mm cane wire'},
-  {src:'images/cane-1.jpg', text:'2 mm cane bundles'},
+  {src:'images/cane-stick-10mm.jpg', text:'100% dry stick, 10 mm', ask:'100% dry cane stick, 10 mm'},
   {src:'images/cane-wire.jpg', text:'Cane wire'},
 ];
-const HOME_PHOTO = {src:'images/cane-1.jpg', text:'Tied bundles of 2 mm cane'};
+const HOME_PHOTO = {src:'images/cane-stick-10mm.jpg', text:'Tied bundles of 10 mm dry cane sticks'};
 /* ------------------------------- */
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -293,7 +296,7 @@ const coil = (bg, k) => { let s = '';
 const pic = (p, i) => { const f = document.createElement('figure'), d = document.createElement('div'), c = document.createElement('figcaption');
   d.className = 'im';
   if (p.src) { const m = new Image(); m.src = p.src; m.alt = p.text; m.loading = 'lazy'; d.append(m); } else d.innerHTML = coil(['#d3144f','#4fd0ee','#d3144f','#0d2a3d'][i % 4], i);
-  const k = document.createElement('a'); k.textContent = 'Ask price'; k.href = wa(`Hello Indian Cane Industries, please share the price and availability of your ${p.text}.`); k.setAttribute('aria-label', `Ask price of ${p.text} on WhatsApp`);
+  const k = document.createElement('a'); k.textContent = 'Ask price'; k.href = wa(`Hello Indian Cane Industries, please share the price and availability of your ${p.ask || p.text}.`); k.setAttribute('aria-label', `Ask price of ${p.text} on WhatsApp`);
   c.append(p.text, k); if (p.wide) f.className = 'wide'; f.append(d, c); return f; };
 $('#pics').append(...PHOTOS.map(pic));
 { const m = new Image(); m.src = HOME_PHOTO.src; m.alt = HOME_PHOTO.text; $('#homePhoto').append(m); }
@@ -307,10 +310,10 @@ const go = first => { const h = location.hash.slice(1), p = PAGES.includes(h) ? 
 addEventListener('hashchange', go); go(true);
 
 /* enquiry */
-const F = ['name', 'town', 'size', 'qty', 'note'];
+const F = ['name', 'town', 'item', 'qty', 'note'];
 const compose = () => { const v = Object.fromEntries(F.map(i => [i, $('#' + i).value.trim()]));
   const t = ['Hello Indian Cane Industries,', v.name || v.town ? `This is ${v.name || 'a customer'}${v.town ? ' from ' + v.town : ''}.` : '',
-    `I need ${v.size ? v.size.replace(/\s*mm$/i, '') + ' mm ' : ''}cane.`, v.qty && 'Quantity: ' + v.qty, v.note && 'For: ' + v.note, 'Please share availability and price.'].filter(Boolean).join('\n');
+    v.item === 'Another size' ? 'I need cane in another size.' : v.item ? 'I need: ' + v.item : 'I would like to ask about your cane.', v.qty && 'Quantity: ' + v.qty, v.note && 'For: ' + v.note, 'Please share availability and price.'].filter(Boolean).join('\n');
   $('#out').textContent = t; $('#send').href = wa(t); };
 $('#f').addEventListener('input', compose); $('#f').addEventListener('change', compose);
 $('#f').addEventListener('submit', e => e.preventDefault()); compose();
@@ -319,7 +322,7 @@ $('#f').addEventListener('submit', e => e.preventDefault()); compose();
 let setGauge = () => {};
 const gauge = () => { const d = +$('#mm').value; $('#mmv').textContent = d;
   $('#use').textContent = d < 5 ? 'Weaving, binding and wrapping joints. Bends easily by hand.' : d < 10 ? 'Basket uprights, trays and lampshade frames.' : d < 18 ? 'Furniture trims, arm loops and curved details.' : 'Chair, sofa and table frames that carry weight.';
-  $('#mmask').textContent = `Ask for ${d} mm cane`; $('#mmask').href = wa(`Hello Indian Cane Industries, I need ${d} mm cane. Please share availability and price.`); setGauge(d); };
+  $('#mmask').textContent = `Ask for ${d} mm cane ${d < 5 ? 'wire' : 'stick'}`; $('#mmask').href = wa(`Hello Indian Cane Industries, I need ${d} mm cane ${d < 5 ? 'wire' : 'stick'}. Please share availability and price.`); setGauge(d); };
 $('#mm').addEventListener('input', gauge); $('#mm').addEventListener('change', gauge); gauge();
 
 /* ---------- 3D ---------- */
@@ -442,7 +445,7 @@ const build = {
 };
 for (const id in build) { const h = $('#' + id); let done = false;
   const wake = new IntersectionObserver(e => { if (done || !e.some(x => x.isIntersecting)) return; done = true; wake.disconnect();
-    try { build[id](h); } catch (err) { h.innerHTML = coil('none', 1); h.firstChild.style.cssText = 'width:100%;height:100%'; } }); wake.observe(h); }
+    try { build[id](h); } catch (err) { if (id === 's-hero') $('.pick').hidden = true; h.innerHTML = coil('none', 1); h.firstChild.style.cssText = 'width:100%;height:100%'; } }); wake.observe(h); }
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
